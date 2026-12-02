@@ -6,18 +6,18 @@
 <title>TA Dashboard Sandbox</title>
 <style>
 :root{
-  --bg:#f3efe4; --ink:#172321; --muted:#66706a; --line:#d8d2c5;
-  --green:#56725f; --green2:#e7eee8; --card:#fffdf8; --navy:#20303a;
+  --bg:#F7F4EE; --ink:#111418; --muted:#5A6170; --line:#E4DFD5;
+  --green:#1E6B52; --green2:#E3EFE9; --card:#FFFFFF; --navy:#111418;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:28px}
 .top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:18px}
-.eyebrow{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:var(--green)}
+.eyebrow{font:700 11px/1.2 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;color:var(--green)}
 h1{font-size:42px;line-height:1.04;margin:9px 0 8px;max-width:780px}
 .sub{max-width:720px;color:var(--muted);line-height:1.6;font-size:14px}
-.demo{max-width:360px;border:1px solid var(--line);background:#faf7ee;padding:14px 15px;border-radius:10px;font-size:11px;line-height:1.5;color:#59625d}
-.demo strong{display:block;color:var(--ink);font:800 10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;margin-bottom:5px}
+.demo{max-width:360px;border:1px solid var(--line);background:#FFFFFF;padding:14px 15px;border-radius:10px;font-size:11px;line-height:1.5;color:#59625d}
+.demo strong{display:block;color:var(--ink);font:800 10px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;margin-bottom:5px}
 .shell{border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 18px 45px rgba(39,50,45,.07)}
 .toolbar{padding:16px 18px;border-bottom:1px solid #e7e2d8;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .tabs{display:flex;gap:6px}
@@ -28,7 +28,7 @@ select{border:1px solid #d7d6cf;background:white;border-radius:8px;padding:9px 3
 .content{padding:18px}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
 .kpi{border:1px solid #e2ded4;border-radius:10px;padding:14px;background:#fff}
-.kpi .label{font:800 9px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#7e857f}
+.kpi .label{font:800 9px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;color:#7e857f}
 .kpi .value{font-size:30px;font-weight:800;margin-top:4px}
 .kpi .note{font-size:10px;color:#7b837e;margin-top:3px}
 .grid{display:grid;grid-template-columns:1.45fr .85fr;gap:14px}
@@ -37,11 +37,11 @@ select{border:1px solid #d7d6cf;background:white;border-radius:8px;padding:9px 3
 .panel-head strong{font-size:12px}.panel-head span{font-size:9px;color:#858b86}
 .table-wrap{overflow:auto}
 table{width:100%;border-collapse:collapse;font-size:10px}
-th{text-align:left;padding:9px 10px;border-bottom:1px solid #ece8df;color:#747c76;font:800 8px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em}
+th{text-align:left;padding:9px 10px;border-bottom:1px solid #ece8df;color:#747c76;font:800 8px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0}
 td{padding:10px;border-bottom:1px solid #f0ede6;vertical-align:middle}
 .status{display:inline-flex;align-items:center;gap:5px;font-weight:700}
 .dot{width:7px;height:7px;border-radius:50%;background:#7b9882}.hold .dot{background:#b9a66b}.filled .dot{background:#627e98}
-.priority{font:800 9px ui-monospace,SFMono-Regular,Menlo,monospace;padding:3px 6px;border-radius:5px;background:#f0f1ee}
+.priority{font:800 9px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;padding:3px 6px;border-radius:5px;background:#f0f1ee}
 .priority.p0{background:#f5e7e4;color:#8b4337}.priority.p1{background:#f5f0dc;color:#7c6825}.priority.p2{background:#e9eff3;color:#456173}
 .chart{padding:16px}
 .bar-row{margin:12px 0}
@@ -58,7 +58,7 @@ td{padding:10px;border-bottom:1px solid #f0ede6;vertical-align:middle}
 .metric-line:first-of-type{margin-top:10px}
 .channel-list{padding:8px 14px 14px}
 .channel-row{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:10px;padding:10px 0;border-bottom:1px solid #efebe4;font-size:10px}
-.channel-row.head{font:800 8px ui-monospace,SFMono-Regular,Menlo,monospace;color:#7d847f;letter-spacing:.06em}
+.channel-row.head{font:800 8px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;color:#7d847f;letter-spacing:0}
 .footer{margin-top:14px;font-size:10px;color:#777f79;text-align:right}
 @media(max-width:800px){
   .top{display:block}.demo{margin-top:14px;max-width:none}
@@ -66,24 +66,38 @@ td{padding:10px;border-bottom:1px solid #f0ede6;vertical-align:middle}
   .cards3{grid-template-columns:1fr}.toolbar{align-items:stretch}.spacer{display:none}
 }
 </style>
-<style>.portfolio-back{position:relative;z-index:999;display:inline-flex;margin:14px 18px 0;padding:8px 11px;border:1px solid #d8d2c5;border-radius:999px;background:#f3efe4;color:#172321;text-decoration:none;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em}</style></head>
-<body><a class="portfolio-back" href="work.html">← BACK TO WORKSPACE</a>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Site skin: aligns this demo with the site design system (fonts, colours, header). Demo logic untouched. */
+.demo-header{background:#F7F4EE}
+.demo-header__inner{max-width:1328px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+@media(min-width:600px){.demo-header__inner{padding:24px 40px}}
+@media(min-width:1024px){.demo-header__inner{padding:24px 64px}}
+.demo-brand{display:inline-flex;align-items:center;min-height:44px;font:700 20px/1 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-0.01em;color:#111418;text-decoration:none}
+.demo-back{display:inline-flex;align-items:center;gap:4px;min-height:44px;font:600 16px/1 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;color:#1E6B52;text-decoration:none}
+.demo-back:hover{color:#155440;text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:2px solid #1E6B52;outline-offset:2px}
+.demo-header__inner{max-width:1180px;padding-inline:28px}
+
+</style>
+</head>
+<body><header class="demo-header"><div class="demo-header__inner"><a class="demo-brand" href="index.html">Bryan Lim</a><a class="demo-back" href="projects.html"><span aria-hidden="true">←</span> All projects</a></div></header>
 <div class="wrap">
   <div class="top">
     <div>
-      <div class="eyebrow">INTERACTIVE SANDBOX / FEATURED WORK</div>
+      <div class="eyebrow">Interactive sandbox</div>
       <h1>TA & Workforce Planning Dashboard</h1>
       <div class="sub">A simplified recreation of the operating view I built to give Talent Acquisition a live picture of hiring capacity, pipeline health, recruiter performance and channel usage.</div>
     </div>
-    <div class="demo"><strong>DEMO ENVIRONMENT · FICTIONAL DATA</strong>All roles, recruiters, hiring activity, metrics and company information shown here are fictional and created solely for demonstration purposes. No live company, employee or candidate data is used.</div>
+    <div class="demo"><strong>Demo environment: fictional data</strong>All roles, recruiters, hiring activity, metrics and company information shown here are fictional and created solely for demonstration purposes. No live company, employee or candidate data is used.</div>
   </div>
 
   <div class="shell">
     <div class="toolbar">
       <div class="tabs">
-        <button class="tab active" data-view="pipeline">PIPELINE</button>
-        <button class="tab" data-view="performance">PERFORMANCE</button>
-        <button class="tab" data-view="channels">CHANNELS</button>
+        <button class="tab active" data-view="pipeline">Pipeline</button>
+        <button class="tab" data-view="performance">Performance</button>
+        <button class="tab" data-view="channels">Channels</button>
       </div>
       <div class="spacer"></div>
       <select id="recruiterFilter" aria-label="Recruiter filter">
@@ -105,18 +119,18 @@ td{padding:10px;border-bottom:1px solid #f0ede6;vertical-align:middle}
     <div class="content">
       <section id="pipelineView">
         <div class="kpis">
-          <div class="kpi"><div class="label">ACTIVE HEADCOUNT</div><div class="value" id="kOpen">0</div><div class="note">Current approved / hiring roles</div></div>
-          <div class="kpi"><div class="label">P0 CRITICAL</div><div class="value" id="kP0">0</div><div class="note">Critical searches in flight</div></div>
-          <div class="kpi"><div class="label">AVG. DAYS OPEN</div><div class="value" id="kDays">0</div><div class="note">Across filtered active roles</div></div>
-          <div class="kpi"><div class="label">CAPACITY LOAD</div><div class="value" id="kCapacity">0%</div><div class="note">Illustrative team capacity</div></div>
+          <div class="kpi"><div class="label">Active headcount</div><div class="value" id="kOpen">0</div><div class="note">Current approved / hiring roles</div></div>
+          <div class="kpi"><div class="label">P0 critical</div><div class="value" id="kP0">0</div><div class="note">Critical searches in flight</div></div>
+          <div class="kpi"><div class="label">Avg. days open</div><div class="value" id="kDays">0</div><div class="note">Across filtered active roles</div></div>
+          <div class="kpi"><div class="label">Capacity load</div><div class="value" id="kCapacity">0%</div><div class="note">Illustrative team capacity</div></div>
         </div>
         <div class="grid">
           <div class="panel">
-            <div class="panel-head"><strong>Live hiring plan</strong><span>FICTIONAL HEADCOUNT</span></div>
-            <div class="table-wrap"><table><thead><tr><th>ROLE</th><th>OWNER</th><th>PRIORITY</th><th>STATUS</th><th>DAYS OPEN</th></tr></thead><tbody id="pipelineRows"></tbody></table></div>
+            <div class="panel-head"><strong>Live hiring plan</strong><span>Fictional headcount</span></div>
+            <div class="table-wrap"><table><thead><tr><th>Role</th><th>Owner</th><th>Priority</th><th>Status</th><th>Days open</th></tr></thead><tbody id="pipelineRows"></tbody></table></div>
           </div>
           <div class="panel">
-            <div class="panel-head"><strong>Capacity by recruiter</strong><span>ACTIVE ROLES</span></div>
+            <div class="panel-head"><strong>Capacity by recruiter</strong><span>Active roles</span></div>
             <div class="chart" id="capacityChart"></div>
             <div class="legend"><span>Active requisitions</span></div>
           </div>
@@ -125,25 +139,25 @@ td{padding:10px;border-bottom:1px solid #f0ede6;vertical-align:middle}
 
       <section id="performanceView" class="hidden">
         <div class="kpis">
-          <div class="kpi"><div class="label">FILLED YTD</div><div class="value" id="pFilled">0</div><div class="note">Filtered recruiter view</div></div>
-          <div class="kpi"><div class="label">AVG. TTF</div><div class="value" id="pTTF">0d</div><div class="note">Open → close</div></div>
-          <div class="kpi"><div class="label">AVG. TTH</div><div class="value" id="pTTH">0d</div><div class="note">Candidate entered → close</div></div>
-          <div class="kpi"><div class="label">OFFER ACCEPTANCE</div><div class="value" id="pOffer">0%</div><div class="note">Illustrative performance metric</div></div>
+          <div class="kpi"><div class="label">Filled YTD</div><div class="value" id="pFilled">0</div><div class="note">Filtered recruiter view</div></div>
+          <div class="kpi"><div class="label">Avg. time to fill</div><div class="value" id="pTTF">0d</div><div class="note">Open → close</div></div>
+          <div class="kpi"><div class="label">Avg. time to hire</div><div class="value" id="pTTH">0d</div><div class="note">Candidate entered → close</div></div>
+          <div class="kpi"><div class="label">Offer acceptance</div><div class="value" id="pOffer">0%</div><div class="note">Illustrative performance metric</div></div>
         </div>
         <div class="cards3" id="performanceCards"></div>
       </section>
 
       <section id="channelsView" class="hidden">
         <div class="kpis">
-          <div class="kpi"><div class="label">SOURCED SHARE</div><div class="value" id="cSourced">0%</div><div class="note">Of fictional closed hires</div></div>
-          <div class="kpi"><div class="label">INBOUND SHARE</div><div class="value" id="cInbound">0%</div><div class="note">Careers / applications</div></div>
-          <div class="kpi"><div class="label">REFERRAL SHARE</div><div class="value" id="cReferral">0%</div><div class="note">Employee / network referrals</div></div>
-          <div class="kpi"><div class="label">TOP CHANNEL</div><div class="value" id="cTop" style="font-size:19px;margin-top:10px">—</div><div class="note">Highest fictional hires</div></div>
+          <div class="kpi"><div class="label">Sourced share</div><div class="value" id="cSourced">0%</div><div class="note">Of fictional closed hires</div></div>
+          <div class="kpi"><div class="label">Inbound share</div><div class="value" id="cInbound">0%</div><div class="note">Careers / applications</div></div>
+          <div class="kpi"><div class="label">Referral share</div><div class="value" id="cReferral">0%</div><div class="note">Employee / network referrals</div></div>
+          <div class="kpi"><div class="label">Top channel</div><div class="value" id="cTop" style="font-size:19px;margin-top:10px">—</div><div class="note">Highest fictional hires</div></div>
         </div>
         <div class="panel">
-          <div class="panel-head"><strong>Channel performance</strong><span>FICTIONAL SOURCE DATA</span></div>
+          <div class="panel-head"><strong>Channel performance</strong><span>Fictional source data</span></div>
           <div class="channel-list">
-            <div class="channel-row head"><div>CHANNEL</div><div>HIRES</div><div>AVG. TTH</div></div>
+            <div class="channel-row head"><div>Channel</div><div>Hires</div><div>Avg. time to hire</div></div>
             <div id="channelRows"></div>
           </div>
         </div>

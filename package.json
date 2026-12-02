@@ -1,7 +1,7 @@
 {
   "name": "bryan-portfolio",
   "version": "3.28.0",
-  "description": "Bryan Lim Portfolio - Talent Acquisition Professional",
+  "description": "Bryan Lim — People & Talent Partner portfolio",
   "private": true,
   "scripts": {
     "dev": "npx http-server -p 3000",
