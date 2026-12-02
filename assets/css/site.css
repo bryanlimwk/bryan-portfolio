@@ -641,3 +641,82 @@ a.career-row:hover { background: var(--surface); }
 }
 .closing-note > * { max-width: 680px; }
 .closing-note p { color: var(--ink-2); }
+
+/* Natural-ratio media: shows a whole image without cropping
+   (used for the ShopBack Connect key visual) */
+.project-card__media--natural,
+.project-feature__frame--natural { aspect-ratio: auto; align-self: start; }
+.project-card__media--natural img,
+.project-feature__frame--natural img { height: auto; object-fit: fill; }
+
+/* 18. Case study ----------------------------------------------------------- */
+.back-link { margin-bottom: calc(var(--space-2) * -1); }
+
+.cs-hero {
+  margin: var(--space-12) 0 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.cs-hero img { width: 100%; border-radius: var(--radius-md); }
+
+.figure { margin: 0; display: grid; gap: var(--space-2); }
+.figure img { width: auto; max-width: 100%; border-radius: var(--radius-md); }
+.figure--narrow { max-width: 320px; }
+figcaption { font-size: var(--fs-small); color: var(--muted); }
+
+.prose { display: grid; gap: var(--space-4); max-width: 680px; }
+.prose p { color: var(--ink-2); }
+.rail__body > .prose + .figure,
+.rail__body > .prose + .gallery { margin-top: var(--space-8); }
+.rail__body { display: grid; align-content: start; }
+
+.rail__head .label { margin-bottom: calc(var(--space-1) * -1); }
+
+.gallery {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+@media (min-width: 600px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery .figure--wide { grid-column: 1 / -1; }
+}
+
+.role-grid {
+  margin: 0;
+  display: grid;
+  gap: var(--space-6);
+}
+@media (min-width: 600px) {
+  .role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.role-grid dt { font-weight: 600; margin-bottom: var(--space-1); }
+.role-grid dd { margin: 0; color: var(--ink-2); }
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-6);
+  counter-reset: step;
+}
+@media (min-width: 600px) {
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.steps li { display: grid; gap: var(--space-1); counter-increment: step; }
+.steps li::before {
+  content: counter(step);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  color: var(--accent);
+}
+.steps strong { font-weight: 600; }
+.steps span { color: var(--ink-2); }
+
+.footnote {
+  padding-top: var(--section);
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+.footnote p { max-width: 680px; }
