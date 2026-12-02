@@ -49,15 +49,13 @@
     </div>
   </section>
 
-  <section class="band band--white" aria-labelledby="projects-title">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 class="h2" id="projects-title">Projects</h2>
-          <p class="section-intro">Three projects that show different sides of what I do: building, analysing and creating experiences.</p>
-        </div>
-        <a class="link" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
-      </div>
+  <section class="container rail" aria-labelledby="projects-title">
+    <div class="rail__head">
+      <h2 class="h2" id="projects-title">Projects</h2>
+      <p class="section-intro">Three projects that show different sides of what I do: building, analysing and creating experiences.</p>
+      <a class="link" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rail__body">
       <div class="card-grid">
         <article class="project-card">
           <figure class="project-card__media">
@@ -91,45 +89,23 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="career-title">
-    <div class="container split">
-      <div class="split__head">
-        <h2 class="h2" id="career-title">Where I’ve worked</h2>
-        <p class="section-intro">Different chapters, one thread: people, the business around them, and always learning.</p>
-      </div>
-      <div class="split__body">
+  <section class="container rail" aria-labelledby="career-title">
+    <div class="rail__head">
+      <h2 class="h2" id="career-title">Where I’ve worked</h2>
+      <p class="section-intro">Different chapters, one thread: people, the business around them, and always learning.</p>
+    </div>
+    <div class="rail__body">
         <ul class="career-list">
           <li>
-            <a class="career-row" href="experience.html#shopback">
-              <img class="career-row__logo" src="assets/img/logos/shopback.jpg" width="200" height="200" alt="">
+            <a class="career-row" href="experience.html#maneuver">
+              <img class="career-row__logo" src="assets/img/logos/maneuver-marketing.jpg" width="200" height="200" alt="">
               <span class="career-row__main">
-                <span class="career-row__name">ShopBack</span>
-                <span class="career-row__tag">People at the centre</span>
-                <span class="career-row__desc">Where I learned recruitment, experienced rapid growth, and saw how People teams can influence the business they’re helping to build.</span>
+                <span class="career-row__name">Maneuver Marketing</span>
+                <span class="career-row__tag">Building for what’s next</span>
+                <span class="career-row__desc">Learning a new DTC business while helping build the recruiting systems, frameworks and ways of working around it.</span>
               </span>
-              <span class="career-row__years">2019 – 2023</span>
+              <span class="career-row__years">2025 – now</span>
             </a>
-          </li>
-          <li>
-            <a class="career-row" href="experience.html#tiktok">
-              <img class="career-row__logo" src="assets/img/logos/tiktok.jpg" width="200" height="200" alt="">
-              <span class="career-row__main">
-                <span class="career-row__name">TikTok</span>
-                <span class="career-row__tag">Learning at scale</span>
-                <span class="career-row__desc">Going deep into technology hiring and learning what recruiting looks like inside an organisation with mature systems at scale.</span>
-              </span>
-              <span class="career-row__years">2023 – 2024</span>
-            </a>
-          </li>
-          <li>
-            <div class="career-row">
-              <span class="career-row__logo career-row__logo--text" aria-hidden="true">NZ</span>
-              <span class="career-row__main">
-                <span class="career-row__name">Working holiday, New Zealand</span>
-                <span class="career-row__tag">A planned career break</span>
-              </span>
-              <span class="career-row__years">2024 – 2025</span>
-            </div>
           </li>
           <li>
             <a class="career-row" href="experience.html#shopback">
@@ -143,30 +119,48 @@
             </a>
           </li>
           <li>
-            <a class="career-row" href="experience.html#maneuver">
-              <img class="career-row__logo" src="assets/img/logos/maneuver-marketing.jpg" width="200" height="200" alt="">
+            <div class="career-row">
+              <span class="career-row__logo career-row__logo--text" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 25 L12 11 L17 18 L21 13 L29 25 Z"/><path d="M10 14.2 L12 11 L14.3 14.3"/></svg></span>
               <span class="career-row__main">
-                <span class="career-row__name">Maneuver Marketing</span>
-                <span class="career-row__tag">Building for what’s next</span>
-                <span class="career-row__desc">Learning a new DTC business while helping build the recruiting systems, frameworks and ways of working around it.</span>
+                <span class="career-row__name">Working holiday, New Zealand</span>
+                <span class="career-row__tag">A planned career break</span>
               </span>
-              <span class="career-row__years">2025 – now</span>
+              <span class="career-row__years">2024 – 2025</span>
+            </div>
+          </li>
+          <li>
+            <a class="career-row" href="experience.html#tiktok">
+              <img class="career-row__logo" src="assets/img/logos/tiktok.jpg" width="200" height="200" alt="">
+              <span class="career-row__main">
+                <span class="career-row__name">TikTok</span>
+                <span class="career-row__tag">Learning at scale</span>
+                <span class="career-row__desc">Going deep into technology hiring and learning what recruiting looks like inside an organisation with mature systems at scale.</span>
+              </span>
+              <span class="career-row__years">2023 – 2024</span>
+            </a>
+          </li>
+          <li>
+            <a class="career-row" href="experience.html#shopback">
+              <img class="career-row__logo" src="assets/img/logos/shopback.jpg" width="200" height="200" alt="">
+              <span class="career-row__main">
+                <span class="career-row__name">ShopBack</span>
+                <span class="career-row__tag">People at the centre</span>
+                <span class="career-row__desc">Where I learned recruitment, experienced rapid growth, and saw how People teams can influence the business they’re helping to build.</span>
+              </span>
+              <span class="career-row__years">2019 – 2023</span>
             </a>
           </li>
         </ul>
         <a class="link" href="experience.html">Read the full story <span aria-hidden="true">→</span></a>
-      </div>
     </div>
   </section>
 
-  <section class="band band--white" aria-labelledby="curious-title">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 class="h2" id="curious-title">What I’m curious about</h2>
-          <p class="section-intro">Three questions that keep me thinking about where Talent Acquisition and People can go next.</p>
-        </div>
-      </div>
+  <section class="container rail" aria-labelledby="curious-title">
+    <div class="rail__head">
+      <h2 class="h2" id="curious-title">What I’m curious about</h2>
+      <p class="section-intro">Three questions that keep me thinking about where Talent Acquisition and People can go next.</p>
+    </div>
+    <div class="rail__body">
       <div class="curiosity-grid">
         <div class="curiosity">
           <h3 class="h3">People</h3>
@@ -184,8 +178,8 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="hello-title">
-    <div class="container">
+  <section class="container rail-end" aria-labelledby="hello-title">
+    <div>
       <div class="hello">
         <img class="hello__photo" src="assets/img/bryan.jpg" width="480" height="480" loading="lazy" alt="Bryan Lim">
         <div class="hello__text">
