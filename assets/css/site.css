@@ -9,15 +9,16 @@
 /* 1. Tokens ---------------------------------------------------------------- */
 :root {
   /* colour */
-  --bg: #FFFFFF;
-  --surface: #F2F3F5;
+  --bg: #F7F4EE;          /* warm cream page background */
+  --band: #FFFFFF;        /* alternate section band */
+  --surface: #EFEBE3;     /* quiet fills on cream */
   --ink: #111418;
   --ink-2: #3C424D;
   --muted: #5A6170;
   --accent: #1E6B52;
   --accent-hover: #155440;
   --on-accent: #FFFFFF;
-  --line: #E3E5E9;
+  --line: #E4DFD5;
 
   /* type */
   --font: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -114,8 +115,6 @@ a { color: var(--accent); }
   padding-inline: var(--gutter);
 }
 
-.section { padding-block: var(--section); }
-.section--tight-top { padding-top: 0; }
 
 .section-head {
   display: flex;
@@ -125,6 +124,15 @@ a { color: var(--accent); }
   gap: var(--space-3) var(--space-6);
   margin-bottom: var(--space-8);
 }
+
+/* Bands: full-width sections that alternate cream and white.
+   They separate sections without divider lines. */
+.band { padding-block: var(--section); }
+.band--white { background: var(--band); }
+main > .band:last-child { padding-bottom: var(--space-12); }
+.band--white .project-card__media { background: var(--bg); }
+
+.section-intro { color: var(--ink-2); max-width: 560px; margin-top: var(--space-2); }
 
 /* 4. Type helpers ---------------------------------------------------------- */
 .display {
@@ -281,7 +289,7 @@ a { color: var(--accent); }
 }
 .btn--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 .btn--secondary {
-  background: var(--bg);
+  background: transparent;
   border-color: var(--ink);
   color: var(--ink);
 }
@@ -392,16 +400,56 @@ a { color: var(--accent); }
   margin: 0 0 var(--space-4);
   padding: 0;
   display: grid;
+  gap: var(--space-2);
 }
-.career-list li {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-1) var(--space-4);
-  padding-block: var(--space-3);
+.career-row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  column-gap: var(--space-4);
+  row-gap: var(--space-1);
+  align-items: center;
+  padding: var(--space-3);
+  margin-inline: calc(var(--space-3) * -1);
+  border-radius: var(--radius-md);
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
 }
-.career-list__name { font-weight: 600; }
-.career-list__years { color: var(--muted); }
+a.career-row:hover { background: var(--surface); }
+.career-row__logo {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.career-row__logo--text {
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  color: var(--ink-2);
+  box-shadow: none;
+}
+.career-row__main { display: grid; gap: 2px; min-width: 0; }
+.career-row__name { font-weight: 600; }
+.career-row__tag { font-size: var(--fs-small); color: var(--muted); }
+.career-row__desc { display: none; color: var(--ink-2); }
+.career-row__years { grid-column: 2; font-size: var(--fs-small); color: var(--muted); }
+
+@media (min-width: 600px) {
+  .career-row {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    column-gap: var(--space-6);
+    align-items: start;
+    padding: var(--space-4);
+    margin-inline: calc(var(--space-4) * -1);
+  }
+  .career-row__logo { width: 56px; height: 56px; }
+  .career-row__desc { display: block; margin-top: var(--space-1); }
+  .career-row__years { grid-column: 3; padding-top: 2px; white-space: nowrap; }
+}
 
 /* 11. Curiosity ------------------------------------------------------------ */
 .curiosity-grid {
@@ -419,7 +467,7 @@ a { color: var(--accent); }
   display: grid;
   gap: var(--space-6);
   padding: var(--space-6);
-  background: var(--surface);
+  background: var(--band);
   border-radius: var(--radius-lg);
 }
 .hello__photo {
