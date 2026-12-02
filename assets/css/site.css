@@ -720,3 +720,35 @@ figcaption { font-size: var(--fs-small); color: var(--muted); }
   color: var(--muted);
 }
 .footnote p { max-width: 680px; }
+
+/* 19. Experience chapters -------------------------------------------------- */
+.chapter-meta {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  column-gap: var(--space-4);
+  row-gap: var(--space-1);
+  align-items: center;
+}
+.chapter-meta .career-row__logo { width: 56px; height: 56px; grid-row: span 2; }
+.chapter-meta__name { font-weight: 600; font-size: var(--fs-h3); line-height: 1.25; }
+.chapter-meta__sub { font-size: var(--fs-small); color: var(--muted); }
+.chapter-meta__extra {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+.chapter-meta__years { font-size: var(--fs-small); color: var(--muted); }
+@media (min-width: 1024px) {
+  .chapter-meta { align-items: start; }
+}
+
+.chapter-body { display: grid; gap: var(--space-4); max-width: 680px; }
+.chapter-body > .label + .h2 { margin-top: calc(var(--space-3) * -1); }
+.chapter-body p { color: var(--ink-2); }
+.chapter-facts { margin: var(--space-2) 0 0; display: grid; gap: var(--space-4); }
+.chapter-facts dt { font-size: var(--fs-label); font-weight: 600; color: var(--muted); margin-bottom: 2px; }
+.chapter-facts dd { margin: 0; color: var(--ink); }
+
+.rail--interlude .chapter-body .h3 { margin: 0; }
+.rail--interlude .chapter-meta__name { font-size: var(--fs-body); }
